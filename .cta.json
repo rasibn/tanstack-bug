@@ -1,0 +1,15 @@
+{
+  "projectName": "tanstack-bug",
+  "mode": "file-router",
+  "typescript": true,
+  "tailwind": true,
+  "packageManager": "bun",
+  "git": true,
+  "version": 1,
+  "framework": "solid",
+  "chosenAddOns": [
+    "biome",
+    "start",
+    "tanstack-query"
+  ]
+}
